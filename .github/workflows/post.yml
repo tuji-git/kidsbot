@@ -2,7 +2,7 @@ name: Post kids videos
 
 on:
   schedule:
-    - cron: "0 */12 * * *"      # every 12 hours (UTC)
+    - cron: "0 14 * * *"        # once a day (14:00 UTC = 17:00 Baghdad). Quality over quantity.
   workflow_dispatch:             # manual "Run workflow" button
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
