@@ -1,0 +1,6 @@
+# Write your OWN episode ideas here, one per line. Lines starting with # are ignored.
+# They are used before the built-in topics (so the channel has YOUR original touch).
+# Examples (delete the # to use):
+# Benny learns to share his honey with a new friend
+# Lily counts the stars before bedtime
+# How to say sorry when we bump into a friend
